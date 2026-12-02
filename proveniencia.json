@@ -1,0 +1,6 @@
+{
+  "origem": "Piloto técnico acadêmico FOEF3 2026-11-05",
+  "arquivo_fonte": "execucoes.jsonl",
+  "sha256_arquivo_fonte": "dd10995f5f08f0fdd9fbf8c3bf58adb1cc15481cd434b3f1577e608ba4ec722f",
+  "transformacao": "Seleção de campos de relatórios e avaliações; exclusão de requisições, caminhos e SQL. Entradas selecionadas sem consultas simuladas."
+}

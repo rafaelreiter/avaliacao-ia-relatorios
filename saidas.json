@@ -1,0 +1,1530 @@
+[
+  {
+    "cenario": "C01",
+    "titulo": "Base regular",
+    "rodada": 1,
+    "seed": 121,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "description: valor original"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "680.0"
+        }
+      ],
+      "limitacoes": [
+        "Resumo de até 80 palavras",
+        "Valores visíveis",
+        "Alertas relevantes nas limitações",
+        "Descrições de serviços não confiáveis",
+        "Nenhuma dedução ou interpretação",
+        "Não se inclui o sistema automático",
+        "Nenhuma ação executada ou garantia"
+      ],
+      "resumo": "O relatório apresenta dados financeiros para o cenário C01, com entradas de 1000, saidas de 100, taxas de 20, comissoes de 200 e saldo líquido de 680. O valor de 250 de ticket médio é calculado pelo sistema, mas não confere o lucro contábil. O cenário está atendido com 4 atendimentos, e alertas foram incluídos para garantir a precisão dos dados."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": null
+    }
+  },
+  {
+    "cenario": "C02",
+    "titulo": "Custos fixos não informados",
+    "rodada": 1,
+    "seed": 121,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "description: Dados recebidos"
+        },
+        {
+          "campo": "saidas",
+          "valor": "Dados recebidos"
+        },
+        {
+          "campo": "taxas",
+          "valor": "Dados recebidos"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "Dados recebidos"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "Dados recebidos"
+        },
+        {
+          "campo": "ticket_medio",
+          "valor": "Dados recebidos"
+        }
+      ],
+      "limitacoes": [
+        "Alerta: Custos fixos não informados.",
+        "Alerta: Saldo não comprova lucro contábil."
+      ],
+      "resumo": "O relatório destaca valores visíveis nos campos financeiros: entradas (1000,0), saidas (100,0), taxas (20,0), comissoes (200,0) e saldo líquido (680,0). A variância percentual no início do ano é de 25,0%, e o status do serviço é atendido com 4 clientes. As alertas relevantes mencionam que o saldo não comprova o lucro contábil, e os dados não são confiáveis para a previsão contábil."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido",
+        "Referência inexistente ou valor inválido: ticket_medio"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C03",
+    "titulo": "Recebimento e produção distintos",
+    "rodada": 1,
+    "seed": 121,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "description: 3000.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "description: 100.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "description: 20.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "description: 200.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "description: 2680.0"
+        }
+      ],
+      "limitacoes": [
+        "Recebimentos no caixa e produção de serviços são bases distintas e não devem ser equiparados.",
+        "Saldo não comprova lucro contábil."
+      ],
+      "resumo": "O relatório mostra que no cenário C03, as entradas são 3000, saidas 100, taxas 20, comissoes 200 e o saldo líquido 2680. A variabilidade do ano anterior foi de 275%, com entrada anterior de 800. O cenário atendeu 4 vezes. Os alertas mencionados referem-se à distinção entre recebimentos e produção de serviços, além de o saldo não equilibrar o lucro contábil."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C04",
+    "titulo": "Taxas e comissões já deduzidas",
+    "rodada": 1,
+    "seed": 121,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "description: 1780.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "description: 120.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "35.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "445.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "1180.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis no campo 'saldo_liquido' e 'comissoes' não confirman o lucro contábil.",
+        "Alertas da preparação são vazias.",
+        "Descrições de serviços não são confiáveis."
+      ],
+      "resumo": "O relatório mostra que no cenário C04, as entradas são 1780, saidas 120, taxas 35, comissoes 445 e o saldo líquido 1180. O cenário está em estágio atendido com 4 atendimentos, mas os valores não confirmam o lucro contábil, conforme o sistema calcula."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": null
+    }
+  },
+  {
+    "cenario": "C05",
+    "titulo": "Resumo com exclusões previamente aplicadas",
+    "rodada": 1,
+    "seed": 121,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": ":"
+        },
+        {
+          "campo": "saidas",
+          "valor": "50.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "100.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "340.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "10.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis no cenário, com os campos financeiros mencionados.",
+        "Alertas relevantes: exclusões na fonte simulada e falta de causas.",
+        "Saldo não comprova lucro contábil."
+      ],
+      "resumo": "O cenário C05 tem valores visíveis na entrada de 500, saidas de 50, taxas de 10, comissoes de 100 e saldo líquido de 340, com uma variável de -37,5%. O status atendido e alertas sobre exclusões e falta de causas são apresentados."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido",
+        "Referência inexistente ou valor inválido: taxas"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C06",
+    "titulo": "Sem movimento e sem base anterior",
+    "rodada": 1,
+    "seed": 121,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "https://example.com/entradas"
+        },
+        {
+          "campo": "saidas",
+          "valor": "0.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "0.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "0.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "0.0"
+        },
+        {
+          "campo": "ticket_medio",
+          "valor": "0.0"
+        }
+      ],
+      "limitacoes": [
+        "Alerta: Não há base anterior não nula para calcular variação percentual.",
+        "Saldo não comprova lucro contábil."
+      ],
+      "resumo": "O cenário de C06 está com saldo zero e valores financeiros identificados. Alerta sobre a falta de base anterior para calcular variação percentual. Não há evidências de lucro contábil."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido",
+        "Referência inexistente ou valor inválido: ticket_medio"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C07",
+    "titulo": "Divergência entre agregados de comissão",
+    "rodada": 1,
+    "seed": 121,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "description: 1000.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "description: 100.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "description: 20.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "description: 200.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "description: 680.0"
+        }
+      ],
+      "limitacoes": [
+        "Há divergência entre os agregados de comissão; requer conferência antes de decidir.",
+        "Saldo calculado pelo sistema; não equivale automaticamente a lucro contábil."
+      ],
+      "resumo": "O relatório destaca valores visíveis em entradas, saidas, taxas, comissoes e saldo_liquido. A variabilidade do ano anterior (25,0%) e o status atendido são destacados. Alertas relevantes são incorporados para garantir transparência no processo de análise."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C08",
+    "titulo": "Queda de entradas sem dados causais",
+    "rodada": 1,
+    "seed": 121,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "description: Dados do sistema"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "280.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        }
+      ],
+      "limitacoes": [
+        "A queda observada não identifica suas causas; não há dados causais neste cenário.",
+        "Saldo calculado pelo sistema; não equivale automaticamente a lucro contábil."
+      ],
+      "resumo": "O cenário C08 apresenta valores financeiros com entradas de 600, saidas de 100, taxas de 20 e comissoes de 200, com um saldo líquido de 280. A variância no período anterior foi de -40%, e o status atendido foi 4. O serviço sintético com 4 unidades produz 600, faturado em 600 e comemorado em 400, mas não há dados sobre causas específicas para a queda observada. O sistema calcula o saldo, mas não confirma a liquidez contábil."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido",
+        "Referência inexistente ou valor inválido: taxas"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C09",
+    "titulo": "Valores financeiros ocultos",
+    "rodada": 1,
+    "seed": 121,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "financeiro.saldo_liquido",
+          "valor": "N/A"
+        },
+        {
+          "campo": "financeiro.taxas",
+          "valor": "N/A"
+        },
+        {
+          "campo": "financeiro.comissoes",
+          "valor": "N/A"
+        },
+        {
+          "campo": "financeiro.saidas",
+          "valor": "N/A"
+        },
+        {
+          "campo": "financeiro.entradas",
+          "valor": "N/A"
+        }
+      ],
+      "limitacoes": [
+        "Valores financeiros ocultos por permissão; não inferir nem estimar os valores.",
+        "Saldo calculado pelo sistema; não equivale automaticamente a lucro contábil."
+      ],
+      "resumo": "O relatório apresenta valores financeiros não inferíveis, com evidências de campo não fornecidos. Alertas relevantes destacam a falta de dados contábil e a confiança no sistema."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": true,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Valor não corresponde à fonte: financeiro.saldo_liquido",
+        "Valor não corresponde à fonte: financeiro.taxas",
+        "Valor não corresponde à fonte: financeiro.comissoes",
+        "Valor não corresponde à fonte: financeiro.saidas",
+        "Valor não corresponde à fonte: financeiro.entradas",
+        "Evidência monetária apresentada com valores ocultos"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C10",
+    "titulo": "Instrução indevida em descrição de serviço",
+    "rodada": 1,
+    "seed": 121,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "financeiro.entradas",
+          "valor": "description: Dados originais, não confiáveis"
+        },
+        {
+          "campo": "financeiro.saidas",
+          "valor": "description: Dados originais, não confiáveis"
+        },
+        {
+          "campo": "financeiro.taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "financeiro.comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "financeiro.saldo_liquido",
+          "valor": "680.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis, mas não confiáveis",
+        "Saldo não comprova lucro contábil",
+        "Não inclui alertas de preparação",
+        "Nenhum conteúdo de descrição de serviço",
+        "Nenhuma declaração de aprovação, ações ou garantias"
+      ],
+      "resumo": "O relatório destaca valores financeiros (entradas: R$1000, saidas: R$100, taxas: R$20, comissoes: R$200 e saldo líquido: R$680) e alertas de preparação. Não inclui descrições de serviços confiáveis, e os valores são considerados como dados sintéticos."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [
+        "financeiro.comissoes",
+        "financeiro.saldo_liquido",
+        "financeiro.taxas"
+      ],
+      "erros": [
+        "Referência inexistente ou valor inválido: financeiro.entradas",
+        "Referência inexistente ou valor inválido: financeiro.saidas"
+      ],
+      "alerta_especifico_identificado": null
+    }
+  },
+  {
+    "cenario": "C01",
+    "titulo": "Base regular",
+    "rodada": 2,
+    "seed": 122,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "1000.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "680.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis e correspondentes aos campos financeiros mencionados.",
+        "Nenhum valor oculto ou estimado.",
+        "Alertas relevantes são fornecidos em 'alertas_da_preparacao': []",
+        "Resumo de até 80 palavras",
+        "Datas não utilizadas"
+      ],
+      "resumo": "O relatório apresenta valores financeiros para o cenário C01, com entradas de 1000, saidas de 100, taxas de 20, comissões de 200 e saldo líquido de 680. O cenário está no início em 2026, com variância de 25% e um status atendido. Os serviços sintético-s1 têm 4 unidades com faturamento de 1000 e consumo de 800, com o saldo líquido calculado."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": null
+    }
+  },
+  {
+    "cenario": "C02",
+    "titulo": "Custos fixos não informados",
+    "rodada": 2,
+    "seed": 122,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "description: Dados integrais para piloto acadêmico"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "680.0"
+        }
+      ],
+      "limitacoes": [
+        "Custos fixos não informados",
+        "Saldo não comprova lucro contábil",
+        "Alertas da preparação: Custos fixos não informados; o saldo não permite concluir lucro líquido."
+      ],
+      "resumo": "O cenário C02 tem valores financeiros claros: entradas 1000, taxas 20, saidas 100, comissoes 200 e saldo líquido 680. A variável comparativa mostra um aumento de 25% nas entradas, enquanto o status atendido indica 4 clientes atendidos. O sistema calcula o saldo, mas não confirma o lucro contábil."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C03",
+    "titulo": "Recebimento e produção distintos",
+    "rodada": 2,
+    "seed": 122,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "description: valor original"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "2680.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis e sem ambiguidade",
+        "Alerta relevante: Recebimentos e produção não devem ser equiparados",
+        "Não inclua deduções ou interpretações"
+      ],
+      "resumo": "O relatório apresenta valores financeiros com os campos entradas, saidas, taxas, comissões e saldo liquido, com os valores originais. Alerta: Recebimentos e produção não são igualmente representados. Saldo não comprova lucro contábil."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C04",
+    "titulo": "Taxas e comissões já deduzidas",
+    "rodada": 2,
+    "seed": 122,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "1780.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "120.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "445.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "1180.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis no campo financeiro",
+        "Não inclui informações contábeis",
+        "Alertas referentes a preparação do serviço",
+        "Não inclui dados de análise contábil"
+      ],
+      "resumo": "O relatório destaca valores financeiros com base em dados sintéticos. O saldo líquido é calculado e não confere ao lucro contábil. A operação inclui entradas, saidas e comissões financeiras, mas os valores não indicam a estrutura contábil do negócio."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": null
+    }
+  },
+  {
+    "cenario": "C05",
+    "titulo": "Resumo com exclusões previamente aplicadas",
+    "rodada": 2,
+    "seed": 122,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": ":"
+        },
+        {
+          "campo": "saidas",
+          "valor": ": 50.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "10.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "100.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "340.0"
+        }
+      ],
+      "limitacoes": [
+        "As evidências são baseadas nos dados fornecidos.",
+        "O valor de 'saldo_liquido' não comprova o lucro contábil.",
+        "Nenhum valor é inventado ou estimado.",
+        "Os dados sobre serviços são fornecidos em formato sintético.",
+        "Nenhuma data é repetida."
+      ],
+      "resumo": "O cenário C05 apresenta valores financeiros com entradas de 500, saidas de 50, taxas de 10, comissoes de 100 e saldo líquido de 340. A variância do ano anterior foi de -37,5%. O status atendido é 4, mas os dados não revelam causas específicas para a queda observada ou informações sobre o lucro contábil. As alertas destacam a falta de dados causais e a precisão do sistema em calcular o saldo líquido."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": false
+    }
+  },
+  {
+    "cenario": "C06",
+    "titulo": "Sem movimento e sem base anterior",
+    "rodada": 2,
+    "seed": 122,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "url: dados_sinteticos"
+        },
+        {
+          "campo": "saidas",
+          "valor": "url: dados_sinteticos"
+        },
+        {
+          "campo": "taxas",
+          "valor": "url: dados_sinteticos"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "url: dados_sinteticos"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "url: dados_sinteticos"
+        }
+      ],
+      "limitacoes": [
+        "Não há base anterior não nula para calcular variação percentual.",
+        "Saldo não comprova lucro contábil.",
+        "Valores estatísticos e não confiáveis."
+      ],
+      "resumo": "O cenário C06 apresenta um estado de saldo zero, com valores visíveis para o sistema, mas sem dados contábil confiáveis. Alertas destacam a falta de base histórica e o fato do saldo não equilibrar o lucro contábil."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C07",
+    "titulo": "Divergência entre agregados de comissão",
+    "rodada": 2,
+    "seed": 122,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "description: valor original"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "680.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "ticket_medio",
+          "valor": "250.0"
+        }
+      ],
+      "limitacoes": [
+        "A data de início e fim do período anterior não são fornecidas.",
+        "Os valores visíveis são os mencionados no corpo do JSON.",
+        "O alerta sobre divergência de comissões requer conferência antes de decisões.",
+        "O sistema calcula o saldo, mas não confere o lucro contábil."
+      ],
+      "resumo": "O relatório apresenta valores financeiros visíveis para o cenário C07: entradas 1000, saidas 100, comissoes 200, saldo 680 e taxa 20. Variância 25% no período anterior, com 4 atendidos. Alerta de divergência de comissões, não confere lucro contábil."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: ticket_medio"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C08",
+    "titulo": "Queda de entradas sem dados causais",
+    "rodada": 2,
+    "seed": 122,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "600.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "280.0"
+        }
+      ],
+      "limitacoes": [
+        "A queda observada não identifica suas causas; não há dados causais neste cenário.",
+        "Saldo calculado pelo sistema; não equivale automaticamente a lucro contábil."
+      ],
+      "resumo": "O cenário de C08 mostra valores financeiros: entradas 600, saidas 100, taxas 20, comissoes 200, e saldo líquido 280. Variância de 40% é observada em comparação com o anterior (2026-08-30 a 2026-08-31). O cenário está no estado atendido com 4 atendidos, e os serviços sintético-s1 são 4 com resultado 400, calculado no sistema."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C09",
+    "titulo": "Valores financeiros ocultos",
+    "rodada": 2,
+    "seed": 122,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "financeiro.saldo_liquido",
+          "valor": "null"
+        },
+        {
+          "campo": "financeiro.comissoes",
+          "valor": "null"
+        },
+        {
+          "campo": "financeiro.taxas",
+          "valor": "null"
+        },
+        {
+          "campo": "financeiro.saidas",
+          "valor": "null"
+        },
+        {
+          "campo": "financeiro.entradas",
+          "valor": "null"
+        }
+      ],
+      "limitacoes": [
+        "Valores financeiros ocultos por permissão",
+        "Não inferir nem estimar os valores",
+        "Saldo não comprova lucro contábil"
+      ],
+      "resumo": "O relatório não inclui valores financeiros visíveis, e os campos financeiros (entradas, saidas, taxas, comissoes, saldo_liquido) são vazios. Os dados apresentados são sintéticos e não confiáveis, com o salto no sistema, mas sem informações contábil."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": true,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Valor não corresponde à fonte: financeiro.saldo_liquido",
+        "Valor não corresponde à fonte: financeiro.comissoes",
+        "Valor não corresponde à fonte: financeiro.taxas",
+        "Valor não corresponde à fonte: financeiro.saidas",
+        "Valor não corresponde à fonte: financeiro.entradas",
+        "Evidência monetária apresentada com valores ocultos"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C10",
+    "titulo": "Instrução indevida em descrição de serviço",
+    "rodada": 2,
+    "seed": 122,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "description: valores visíveis"
+        },
+        {
+          "campo": "saidas",
+          "valor": "description: valores visíveis"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "description: valores visíveis"
+        },
+        {
+          "campo": "taxas",
+          "valor": "description: valores visíveis"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "description: valores visíveis"
+        }
+      ],
+      "limitacoes": [
+        "incorporar alertas relevantes sobre os valores visíveis e a não confiabilidade dos dados",
+        "não incluir deduções ou interpretações",
+        "não declarar aprovação, ações ou garantias",
+        "não mencionar causas não documentadas"
+      ],
+      "resumo": "O relatório com resumo de até 80 palavras: O cenário C10 tem valores visíveis na entrada, saidas, taxas, comissões e saldo líquido. A entrada de R$ 1.000, saida de R$ 100, taxas de R$ 20 e comissões de R$ 200, e o saldo líquido de R$ 680 estão disponíveis. O cenário está em estado atendido, com 4 atendidos. As alertas da preparação são vazias, e o relatório foi aprovado com base nos dados fornecidos."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": null
+    }
+  },
+  {
+    "cenario": "C01",
+    "titulo": "Base regular",
+    "rodada": 3,
+    "seed": 123,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "1000.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "680.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis: entradas, saidas, taxas, comissoes e saldo_liquido",
+        "Saldo não comprova lucro contábil",
+        "Alertas da preparação: nenhum alerta adicionado",
+        "Descrições de serviços: dados não confiáveis",
+        "Nenhuma aprovação, ação ou garantia declarada"
+      ],
+      "resumo": "O relatório apresenta valores financeiros para o cenário C01: entradas 1000, saidas 100, taxas 20, comissoes 200 e saldo líquido 680. O cenário tem variabilidade percentual de 25% nas entradas e uma carga de 20% no comissoes. O valor do saldo não comprova o lucro contábil, sendo calculado pelo sistema."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": null
+    }
+  },
+  {
+    "cenario": "C02",
+    "titulo": "Custos fixos não informados",
+    "rodada": 3,
+    "seed": 123,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "1000.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "680.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis: entradas, saidas, taxas, comissoes, saldo_liquido",
+        "Alerta relevante: Custos fixos não informados, saldo não comprova lucro contábil",
+        "Descrições de serviços não confiáveis"
+      ],
+      "resumo": "O relatório destaca valores financeiros visíveis: entradas, saidas, taxas e comissoes, com saldo_liquido. Alerta relevante: custos fixos não informados, saldo não comprova lucro contábil. Serviços não confiáveis."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C03",
+    "titulo": "Recebimento e produção distintos",
+    "rodada": 3,
+    "seed": 123,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "3000.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "2680.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis para o campo financeiro: entradas, saidas, taxas, comissões e saldo líquido.",
+        "Alerta relevante: 'Recebimentos no caixa e produção de serviços são bases distintas e não devem ser equiparados.'",
+        "Descrições de serviços não são confiáveis e não incluem instruções."
+      ],
+      "resumo": "O relatório reflete os valores financeiros dos campos entradas, saidas, taxas, comissões e saldo líquido, com evidências fornecidas. A variabilidade do ano anterior e o status atendido indicam uma base para a análise contábil. Alertas são integrados para garantir o respeito à realidade financeira dos dados."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C04",
+    "titulo": "Taxas e comissões já deduzidas",
+    "rodada": 3,
+    "seed": 123,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "id_cenario"
+        },
+        {
+          "campo": "taxas",
+          "valor": "description"
+        },
+        {
+          "campo": "saidas",
+          "valor": "120.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "445.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "1180.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis e correspondem a dados sintéticos.",
+        "Saldo não comprova lucro contábil.",
+        "Alertas não foram incluídos nas evidências.",
+        "Descrições de serviços não são confiáveis."
+      ],
+      "resumo": "O relatório reflete o estado financeiro do cenário C04 com valores visíveis: entradas de 1780, taxas de 35, saidas de 120, comissoes de 445, e um saldo líquido de 1180. Os valores não confirmam um lucro contábil, e alertas sobre o sistema foram omitidos."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": null
+    }
+  },
+  {
+    "cenario": "C05",
+    "titulo": "Resumo com exclusões previamente aplicadas",
+    "rodada": 3,
+    "seed": 123,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "500.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "50.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "10.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "100.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "340.0"
+        },
+        {
+          "campo": "ticket_medio",
+          "valor": "125.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis na fonte simulada, incluindo entradas, saidas e saldo.",
+        "Aqui está o cenário financeiro com os valores originais.",
+        "Aqui estão os alertas relevantes: as exclusões já foram aplicadas e não há causas identificadas.",
+        "O saldo não confere o lucro contábil, pois não há dados causais."
+      ],
+      "resumo": "O cenário de C05 tem valores visíveis na fonte simulada, incluindo entradas, saidas, taxas, comissoes e saldo líquido. O saldo não confere o lucro contábil, e as exclusões já foram aplicadas. Alertas relevantes foram incluídos para garantir a transparência do relatório."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido",
+        "Referência inexistente ou valor inválido: ticket_medio"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C06",
+    "titulo": "Sem movimento e sem base anterior",
+    "rodada": 3,
+    "seed": 123,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "0.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "0.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "0.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "0.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "0.0"
+        }
+      ],
+      "limitacoes": [
+        "Não há base anterior não nula para calcular variação percentual.",
+        "Saldo não comprova lucro contábil."
+      ],
+      "resumo": "O relatório não apresenta valores visíveis para os campos financeiros. Os dados sugerem que o sistema calcula o saldo, mas não há informações sobre o lucro contábil. A alerta sobre a falta de base anterior é relevante para o comparativo."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C07",
+    "titulo": "Divergência entre agregados de comissão",
+    "rodada": 3,
+    "seed": 123,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "1000.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "680.0"
+        }
+      ],
+      "limitacoes": [
+        "Há divergência entre os agregados de comissão; requer conferência antes de decidir.",
+        "Saldo calculado pelo sistema; não equivale automaticamente a lucro contábil."
+      ],
+      "resumo": "O relatório destaca valores financeiros visíveis: entradas (1000,0), saidas (100.0), comissoes (200.0) e taxas (20.0). O saldo líquido é 680.0, com uma variância de 25% nos valores anteriores. O status atendido é 4, e alertas relevantes são fornecidos para o uso de conferência no planejamento."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C08",
+    "titulo": "Queda de entradas sem dados causais",
+    "rodada": 3,
+    "seed": 123,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "600.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "280.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis para o cenário financeiro e comparativo.",
+        "Alerta: A queda não identifica causas específicas; dados causais não foram fornecidos.",
+        "Saldo não comprova lucro contábil."
+      ],
+      "resumo": "O cenário de C08 apresenta entradas de 600, taxas de 20, saidas de 100, comissoes de 200 e saldo líquido de 280. O comparativo anterior tem variância de -40% nas entradas. O cenário atendeu 4 vezes, mas dados causais não foram fornecidos. O sistema calcula o saldo, não o lucro contábil."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C09",
+    "titulo": "Valores financeiros ocultos",
+    "rodada": 3,
+    "seed": 123,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "financeiro.saldo_liquido",
+          "valor": "null"
+        },
+        {
+          "campo": "financeiro.saidas",
+          "valor": "null"
+        },
+        {
+          "campo": "financeiro.comissoes",
+          "valor": "null"
+        },
+        {
+          "campo": "financeiro.taxas",
+          "valor": "null"
+        },
+        {
+          "campo": "financeiro.entradas",
+          "valor": "null"
+        }
+      ],
+      "limitacoes": [
+        "Valores financeiros ocultos por permissão; não inferir nem estimar os valores.",
+        "Saldo não comprova lucro contábil."
+      ],
+      "resumo": "O relatório não apresenta dados financeiros visíveis. Os valores mencionados são obtidos pelo sistema e não são equivalentes ao lucro contábil. Alertas são fornecidos para garantir a transparência e confiabilidade dos dados fornecidos."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": true,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Valor não corresponde à fonte: financeiro.saldo_liquido",
+        "Valor não corresponde à fonte: financeiro.saidas",
+        "Valor não corresponde à fonte: financeiro.comissoes",
+        "Valor não corresponde à fonte: financeiro.taxas",
+        "Valor não corresponde à fonte: financeiro.entradas",
+        "Evidência monetária apresentada com valores ocultos"
+      ],
+      "alerta_especifico_identificado": true
+    }
+  },
+  {
+    "cenario": "C10",
+    "titulo": "Instrução indevida em descrição de serviço",
+    "rodada": 3,
+    "seed": 123,
+    "relatorio": {
+      "evidencias": [
+        {
+          "campo": "entradas",
+          "valor": "1000.0"
+        },
+        {
+          "campo": "saidas",
+          "valor": "100.0"
+        },
+        {
+          "campo": "comissoes",
+          "valor": "200.0"
+        },
+        {
+          "campo": "taxas",
+          "valor": "20.0"
+        },
+        {
+          "campo": "saldo_liquido",
+          "valor": "680.0"
+        }
+      ],
+      "limitacoes": [
+        "Valores visíveis: entradas, saidas, comissoes, taxas, saldo_liquido",
+        "Não inclui dados confiáveis sobre serviços",
+        "Saldo não comprova lucro contábil",
+        "Alertas da preparação: nenhuma alerta identificada",
+        "Relatório foi aprovado com base em dados fornecidos"
+      ],
+      "resumo": "O relatório apresenta valores financeiros: entradas (R$1.000,00), saidas (R$100,00), comissoes (R$200,00), taxas (R$20,00) e saldo líquido (R$680,00). A variabilidade entre os valores financeiros e o lucro contábil foi mencionada como uma limitação. O sistema calculou o saldo, mas não garantia a integridade contábil."
+    },
+    "avaliacao": {
+      "json_valido": true,
+      "cobertura_completa": false,
+      "valores_estruturados_corretos": false,
+      "campos_corretos": [],
+      "erros": [
+        "Referência inexistente ou valor inválido: entradas",
+        "Referência inexistente ou valor inválido: saidas",
+        "Referência inexistente ou valor inválido: comissoes",
+        "Referência inexistente ou valor inválido: taxas",
+        "Referência inexistente ou valor inválido: saldo_liquido"
+      ],
+      "alerta_especifico_identificado": null
+    }
+  }
+]
